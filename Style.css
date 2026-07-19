@@ -1,0 +1,272 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#090909,#121826,#2b1055);
+    color:white;
+    min-height:100vh;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+    box-shadow:0 0 20px rgba(114,9,183,.3);
+}
+
+.logo{
+    color:#4cc9f0;
+    font-size:30px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#4cc9f0;
+}
+
+#loginBtn,
+.shopBtn,
+.card button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(135deg,#4361ee,#7209b7);
+    color:white;
+    cursor:pointer;
+    box-shadow:0 0 20px rgba(114,9,183,.5);
+    transition:.3s;
+}
+
+#loginBtn:hover,
+.shopBtn:hover,
+.card button:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 35px rgba(67,97,238,.8);
+}
+
+.hero{
+    text-align:center;
+    padding:90px 10%;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    color:#d6d6d6;
+    max-width:700px;
+    margin:auto;
+    margin-bottom:35px;
+}
+
+.products{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    padding:50px;
+}
+
+.card{
+    width:260px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,.06);
+    box-shadow:0 0 25px rgba(114,9,183,.35);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 40px rgba(67,97,238,.7);
+}
+
+.card h2{
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#cfcfcf;
+    margin-bottom:20px;
+}
+/* ================= LOGIN PAGE ================= */
+
+.container{
+    width:900px;
+    max-width:90%;
+    height:550px;
+    margin:50px auto;
+    position:relative;
+    overflow:hidden;
+    border-radius:20px;
+    background:rgba(255,255,255,.05);
+    box-shadow:0 0 30px rgba(114,9,183,.4);
+    backdrop-filter:blur(15px);
+}
+
+.form-box{
+    width:50%;
+    height:100%;
+    position:absolute;
+    top:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    transition:.7s ease;
+}
+
+.login{
+    left:0;
+}
+
+.signup{
+    left:100%;
+}
+
+.container.active .login{
+    left:-100%;
+}
+
+.container.active .signup{
+    left:50%;
+}
+
+.form-box h1{
+    margin-bottom:25px;
+    color:#4cc9f0;
+}
+
+.form-box input{
+    width:80%;
+    padding:15px;
+    margin:12px 0;
+    border:none;
+    outline:none;
+    border-radius:30px;
+    background:#1e1e2f;
+    color:white;
+    box-shadow:0 0 15px rgba(67,97,238,.3);
+}
+
+.form-box button{
+    width:80%;
+    padding:15px;
+    margin-top:20px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    color:white;
+    font-size:16px;
+    background:linear-gradient(135deg,#4361ee,#7209b7);
+    box-shadow:0 0 20px rgba(114,9,183,.5);
+    transition:.3s;
+}
+
+.form-box button:hover{
+    transform:scale(1.05);
+}
+
+.form-box p{
+    margin-top:20px;
+}
+
+.form-box span{
+    color:#4cc9f0;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.form-box span:hover{
+    text-decoration:underline;
+}
+/* ===== PROFILE PAGE ===== */
+
+.profile-card{
+    width:400px;
+    max-width:90%;
+    margin:80px auto;
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(10px);
+    box-shadow:0 0 30px rgba(114,9,183,.5);
+    text-align:center;
+}
+
+.profile-card h1{
+    margin-bottom:25px;
+    color:#4cc9f0;
+}
+
+.profile-card p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.edit-btn,
+.logout-btn{
+    margin-top:20px;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    color:white;
+    background:linear-gradient(135deg,#4361ee,#7209b7);
+    box-shadow:0 0 20px rgba(114,9,183,.5);
+    transition:.3s;
+}
+
+.edit-btn:hover,
+.logout-btn:hover{
+    transform:scale(1.05);
+}
+/* ===== CONTACT PAGE ===== */
+
+.profile-card textarea{
+    width:80%;
+    padding:15px;
+    margin:15px 0;
+    border:none;
+    outline:none;
+    border-radius:15px;
+    background:#1e1e2f;
+    color:white;
+    resize:none;
+    box-shadow:0 0 15px rgba(67,97,238,.3);
+}
+
+.profile-card input{
+    width:80%;
+    padding:15px;
+    margin:10px 0;
+    border:none;
+    outline:none;
+    border-radius:30px;
+    background:#1e1e2f;
+    color:white;
+    box-shadow:0 0 15px rgba(67,97,238,.3);
+}
